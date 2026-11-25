@@ -1,0 +1,175 @@
+<style>
+
+
+html {
+    font-size: 20px;
+}
+
+/* * {
+    color:black !important;
+} */
+
+
+body {
+    background-color: #F4FFFD;
+    display: flex;
+    justify-content: center;
+    gap: 8px;
+}
+
+#content {
+    width: 80%;
+    max-width: 800px;
+    min-width: 340px;
+    /* padding-top: 10px; */
+
+    padding: 10px 20px;
+    /* border-style: solid;
+    border-width: 2px; */
+}
+
+#content img {
+    display: block;
+    margin: 0 auto;
+}
+
+nav ul {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 5%;
+    list-style:none;
+    padding-left: 0;
+    padding: 5px 20px;
+    font-family: "Fruit", system-ui;
+}
+nav ul li {
+    text-align: center;
+}
+
+#content h1 {
+    text-align: center;
+}
+
+#content ul.blog {
+    justify-content: left;
+}
+
+h1 {
+    color: #FF6700;
+}
+
+h2, h3, h4, h5 {
+    color: #011936;
+    text-align: center;
+}
+
+h2.subtitle {
+    text-align: center;
+    padding: 0;
+    color: #B27092;
+}
+h1.title {
+    text-align: center;
+    font-size: 1.7em;
+}
+
+a {
+    text-decoration: none;
+    color: #B27092;
+}
+a:hover {
+    color: #95C623;
+}
+
+a:focus {
+    color: #FF6700
+}
+
+#shelf {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 15px 2%;
+}
+
+.project {
+    display: flex;
+    flex-direction: column;
+    /* margin: 10px 0px; */
+}
+.project img {
+    float: left;
+    margin-right: 8px;
+    width: 100%;
+    aspect-ratio: 1/1;
+    object-fit: cover;
+}
+.project h3 {
+    margin: 0;
+    text-align: center;
+    font-family: "Fruit", system-ui;
+}
+.project p {
+    margin: 0;
+    font-family: "MS", system-ui;
+}
+
+@media (max-width: 600px) {
+  #shelf {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  #content img {
+    display: block;
+    margin: 0 auto;
+    min-width: 85%;
+  }
+
+  input, textarea {
+    font-family: "MS", system-UI;
+    border-radius: 0;
+    min-width: 80%;
+  }
+
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    align-items: center;
+}
+
+input, textarea {
+    font-family: "MS", system-UI;
+    border-radius: 0;
+    font-size: 1em;
+    width: 60%;
+}
+
+textarea {
+    resize:vertical;
+    min-height: 2.2em;
+}
+
+button {
+    border-style: none;
+    background: none;
+    font-family: "Fruit", system-UI;
+    font-size: 1em;
+    color: #95C623;
+    cursor: pointer;
+    padding-top: 5px;
+}
+
+button:hover {
+    color:#B27092;
+}
+
+p.center {
+    text-align: center;
+}
+
+#footer-space {
+    height: 200px;
+}   
+</style>
