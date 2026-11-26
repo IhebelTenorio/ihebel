@@ -114,6 +114,24 @@ a:focus {
     gap: 15px 2%;
 }
 
+.taglist ul {
+    display: flex;
+    flex-wrap: wrap;
+    gap:2px 7px;
+    list-style:none;
+    padding: 0;
+    margin:0;
+    margin-bottom: 3px;
+}
+
+li.tag {
+    color:#F4FFFD;
+    font-size: .8em;
+    padding-inline: .6ch;
+    /* width: fit-content; */
+    background-color: #B27092;
+}
+
 .project {
     display: flex;
     flex-direction: column;
@@ -152,6 +170,14 @@ a:focus {
     min-width: 80%;
   }
 
+  form p {
+    min-width: 80%;
+  }
+
+}
+
+input, textarea {
+    margin-bottom: 10px;
 }
 
 form {
@@ -159,6 +185,11 @@ form {
     flex-direction: column;
     gap: 5px;
     align-items: center;
+}
+
+form p {
+    margin: 0;
+    width: 60%;
 }
 
 input, textarea {
@@ -170,7 +201,7 @@ input, textarea {
 
 textarea {
     resize:vertical;
-    min-height: 2.2em;
+    min-height: 4.6em;
 }
 
 button {

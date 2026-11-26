@@ -1,0 +1,31 @@
+---
+import ReadingMenu from '../components/ReadingMenu.astro'
+import '../styles/global.css'
+interface Props {
+  title?: string;
+  pageName?:string;
+  extraFooter?: boolean;
+  bannerImg?: string;
+}
+const {title, pageName, extraFooter=true, bannerImg} = Astro.props;
+---
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" type="image/svg+xml" href="/IIcon.svg" />
+    <link rel="icon" href="/IIcon.ico" />
+    <title>{title}</title>
+</head>
+<body>
+    <div id="content">
+        {bannerImg && <img src={bannerImg}>}
+        <ReadingMenu />
+        <h1 class="fruit">{pageName}</h1>
+        <slot />
+        {extraFooter && <footer id="footer-space"></footer>}
+    </div>
+</body>
+</html>

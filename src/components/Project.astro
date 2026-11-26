@@ -1,0 +1,28 @@
+---
+interface Props {
+  src?: string;
+  title?: string;
+  desc?: string;
+  tags?: string[];
+}
+const {
+    src='',
+    title='[Project title]',
+    desc='[Project description here]',
+    tags = ['tag1','tag2']
+} = Astro.props;
+
+---
+
+<div class="project">
+    <img src={src}>
+    <h3>{title}</h3>
+    <div class="taglist">
+    <ul class="taglist ms">
+        <li class="fruit">Tags:</li>
+        {tags.map((tag) => <li class="tag"> [{tag}] </li>)}
+    </ul>
+    </div>
+
+    <p>{desc}</p>
+</div>
