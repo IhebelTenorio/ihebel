@@ -4,12 +4,14 @@ interface Props {
   title?: string;
   desc?: string;
   tags?: string[];
+  link?: string;
 }
 const {
     src='',
     title='[Project title]',
     desc='[Project description here]',
-    tags = ['tag1','tag2']
+    tags = ['tag1','tag2'],
+    link = "/portfolio"
 } = Astro.props;
 
 ---
@@ -23,6 +25,6 @@ const {
         {tags.map((tag) => <li class="tag"> [{tag}] </li>)}
     </ul>
     </div>
-
-    <p>{desc}</p>
+    <p class="ms">{desc}</p>
+    <p><a class="fruit" href={link} target="_blank" rel="noopener noreferrer">See more...</a></p>
 </div>

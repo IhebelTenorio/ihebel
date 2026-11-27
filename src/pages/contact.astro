@@ -8,13 +8,13 @@ import GlobalLayout from '../layouts/GlobalLayout.astro'
     <form action="https://api.web3forms.com/submit" method="POST">
         <input type="hidden" name="access_key" value="757cb28f-6fea-496d-9f46-3e1834c7b847">
         <!-- <p class="ms">Name:</p> -->
-        <p class="ms"><b>Your name:</b></p>
-        <input type="text" name="name" placeholder="John Doe" required>
-        <p class="ms"><b>Your email:</b></p>
-        <input type="email" name="email" placeholder="john@example.com" required>
-        <p class="ms"><b>Your message:</b></p>
-        <textarea name="message" placeholder="Your message / también puedes escribir en español" required></textarea>
-        <button type="submit">Submit</button>
+        <p class="fruit"><b>Your name:</b></p>
+        <input class="ms" type="text" name="name" placeholder="John Doe" required>
+        <p class="fruit"><b>Your email:</b></p>
+        <input class="ms" type="email" name="email" placeholder="john@example.com" required>
+        <p class="fruit"><b>Your message:</b></p>
+        <textarea class="ms" name="message" placeholder="Your message / también puedes escribir en español" required></textarea>
+        <button type="submit" class="fruit">Submit</button>
         </form>
-	<a href="/contact/message-sent">sent</a>
+	<!-- <a href="/contact/message-sent">sent</a> -->
 </GlobalLayout>
