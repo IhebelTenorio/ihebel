@@ -1,8 +1,22 @@
 ---
 import GlobalLayout from '../layouts/GlobalLayout.astro'
+import BlogIndex from '../layouts/BlogIndex.astro';
+import BlogEntry from '../components/BlogEntry.astro';
+import type { iban } from 'astro:schema';
+const entries = Object.values(import.meta.glob("./blog/*.md", {eager:true}));
 ---
 
 
 <GlobalLayout title="Blog" pageName="Chronicle">
-	<p>Guten Morgen!</p>
+<p>All dates are in yyyy-mm-dd format since I believe in metric system</p>
+	<BlogIndex>
+		{
+		entries.map((i) =>
+			<BlogEntry title={i.frontmatter.title} link={i.url} date={i.frontmatter.date}/>
+		)
+		}
+		
+	</BlogIndex>
+
+	<!-- <a href="blog/rol_disappearance">roles disappearance</a> -->
 </GlobalLayout>

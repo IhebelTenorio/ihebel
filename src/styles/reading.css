@@ -1,0 +1,38 @@
+p {
+    font-family: MS;
+}
+
+h1 {
+    font-family: Fruit;
+}
+
+h2, h3, h4 {
+    font-family: Fruit;
+}
+
+h3, h4 {
+    text-align: left;
+}
+
+blockquote {
+    margin: 0;
+    /* padding-top: 5px;
+    padding-bottom: 5px; */
+    border-style: solid;
+    border-width: 1px;
+}
+
+blockquote p {
+    margin: 20px 40px;
+}
+
+.blockquote p {
+    margin-inline: 30px;
+    margin-top: 0;
+}
+
+ul {
+    font-family: MS;
+    list-style: "- ";
+
+}

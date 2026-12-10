@@ -1,0 +1,30 @@
+---
+interface Props {
+  title?: string;
+  summary?: string;
+  tags?: string[];
+  link?: string;
+  date?: string;
+}
+const {
+    title='[Post title]',
+    summary,
+    tags = ['tag1','tag2'],
+    link = "/blog",
+    date = "dd/mm/yyyy"
+} = Astro.props;
+---
+
+<div class="entry">
+    <h3>{title}</h3>
+    <div class="taglist">
+    <p class="date">{date}</p>
+    <ul class="taglist ms">
+        <li class="fruit">Tags:</li>
+        {tags.map((tag) => <li class="tag"> [{tag}] </li>)}
+    </ul>
+    </div>
+    {summary && <p class="ms">{summary}</p>}
+    <a class="fruit" href={link}>See all post...</a>
+
+</div>

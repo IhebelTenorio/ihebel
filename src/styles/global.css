@@ -180,6 +180,24 @@ li.tag {
     font-size: .9em;
 }
 
+
+.entry {
+    border-style: solid;
+    border-width: 1px;
+    padding: 10px;
+}
+
+.entry h3 {
+    margin: 0;
+    /* margin-bottom: 10px; */
+}
+
+.entry .date {
+    margin: 0;
+    font-size: .9em;
+    color: #011936;
+}
+
 @media (max-width: 730px) {
   #shelf {
     grid-template-columns: repeat(2, 1fr);
@@ -255,3 +273,4 @@ p.center {
 #footer-space {
     height: 200px;
 }
+
