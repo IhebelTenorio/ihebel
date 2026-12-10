@@ -12,7 +12,13 @@ const entries = Object.values(import.meta.glob("./blog/*.md", {eager:true}));
 	<BlogIndex>
 		{
 		entries.map((i) =>
-			<BlogEntry title={i.frontmatter.title} link={i.url} date={i.frontmatter.date}/>
+			<BlogEntry
+				title={i.frontmatter.title}
+				link={i.url} 
+				date={i.frontmatter.date}
+				tags={i.frontmatter.tags}
+				summary={i.frontmatter.summary}
+			/>
 		)
 		}
 		

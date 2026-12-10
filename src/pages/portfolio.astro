@@ -3,22 +3,26 @@ import GlobalLayout from '../layouts/GlobalLayout.astro'
 import PortfolioShelf from '../layouts/PortfolioShelf.astro';
 import Project from '../components/Project.astro';
 
-const famaposTags = ["punto de venta", "Java"];
-const famaposDesc = "Software de punto de venta destinado a pequeños comercios de retail (comúnmente operados por el propio dueño) como opción para digitalizar su operación.";
+const famaposTags = ["Java", "Spring Boot", "JavaFX", "Fxweaver", "PostgreSQL", "Desktop App", "Point of Sale", "Pharmacy", "Management", "Linux", "CSV Export"];
+const famaposDesc = "FaMa-POS is a local pharmacy point-of-sale (POS) desktop system (~99% complete) built for Linux environments using Java 21, Spring Boot 3.3.3, JavaFX 21 (integrated via javafx-weaver-spring-boot-starter), and a local PostgreSQL database (ddl-auto: none). Designed for reliable single-operator counter workflows, it manages a 1-to-N product-to-compound/grammage catalog with low-stock and expiration alerts, logical deactivation vs. password-protected deletion, USB barcode scanner checkout with stock-cap validation, ticket history with reprints and protected refunds, CSV exports, and direct ESC/POS thermal printer and cash-drawer integration via /dev/usb/lp0 with CUPS fallback-with sales/margin metrics and multi-range CSV and history exports."
+
 ---
 
 
 <GlobalLayout title="Portfolio" pageName="Grimoire">
 	 <p class="ms">
 		These projects are built (and some maintained) using generative AI
-        (<a href="./blogs/IA-Manifiesto.html">I'm not against AI.</a>). Also, they don't follow this site's retro-design guidelines
+        (<a href="./about-me">I'm not against AI.</a>). Also, they don't follow this site's retro-design guidelines
         so you can expect a more modern approach to UI/UX and more complex systems than what you see here. 
         <br>That said I hope you find them interesting.
     </p>
     <h2 class="fruit">---=-= Index =-=---</h2>
 	<PortfolioShelf>
-		<Project title="FaMa-POS", tags={famaposTags} desc={famaposDesc} link="https://www.youtube.com/"/>
-        <Project title="FaMa-POS", tags={famaposTags} desc={famaposDesc}/>
-        <Project title="FaMa-POS", tags={famaposTags} desc={famaposDesc}/>
+		<Project
+            title="FaMa-POS"
+            tags={famaposTags}
+            desc={famaposDesc}
+            src='old-cash-register.png'
+            link="https://github.com/IhebelTenorio/fama-pos"/>
 	</PortfolioShelf>
 </GlobalLayout>

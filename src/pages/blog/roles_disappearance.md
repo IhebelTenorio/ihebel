@@ -3,6 +3,13 @@ layout: ../../layouts/ReadingLayout.astro
 title: The disappearance of (specific) developer roles
 author: Ihebel Tenorio
 date: '2026-12-10'
+tags: 
+    - Research
+    - Opinion
+    - Tech Roles
+    - Organizational Flattening
+    - Role Compression
+summary: "Where's Backend? Where's QA?. Role compression, organizational flattening ant its effects around the tech job titles for the next years."
 ---
 
 # The disappearance of (specific) developer roles
