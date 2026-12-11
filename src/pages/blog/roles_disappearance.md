@@ -9,7 +9,7 @@ tags:
     - Tech Roles
     - Organizational Flattening
     - Role Compression
-summary: "Where's Backend? Where's QA?. Role compression, organizational flattening ant its effects around the tech job titles for the next years."
+summary: "Where's Backend? Where's QA?. Role compression, organizational flattening and its effects around the tech job titles for the next years."
 ---
 
 # The disappearance of (specific) developer roles
