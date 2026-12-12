@@ -1,20 +1,20 @@
-p {
+#content article p {
     font-family: MS;
 }
 
-h1 {
+#content article h1 {
     font-family: Fruit;
 }
 
-h2, h3, h4 {
+#content article h2, h3, h4 {
     font-family: Fruit;
 }
 
-h3, h4 {
+#content article h3, h4 {
     text-align: left;
 }
 
-blockquote {
+#content article blockquote {
     margin: 0;
     /* padding-top: 5px;
     padding-bottom: 5px; */
@@ -22,16 +22,16 @@ blockquote {
     border-width: 1px;
 }
 
-blockquote p {
+#content article blockquote p {
     margin: 20px 40px;
 }
 
-.blockquote p {
+#content article .blockquote p {
     margin-inline: 30px;
     margin-top: 0;
 }
 
-ul {
+#content article ul {
     font-family: MS;
     list-style: "- ";
 

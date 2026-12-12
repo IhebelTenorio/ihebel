@@ -25,7 +25,9 @@ const {title, pageName, extraFooter=true, bannerImg} = Astro.props;
         {bannerImg && <img src={bannerImg}>}
         <ReadingMenu />
         <h1 class="fruit">{pageName}</h1>
+        <article>
         <slot />
+        </article>
         {extraFooter && <footer id="footer-space"></footer>}
     </div>
 </body>
